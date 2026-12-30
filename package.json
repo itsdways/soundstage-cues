@@ -1,0 +1,9 @@
+{
+  "name": "soundstage-cues",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline, reproducible spatial soundscape cue authoring and WAV rendering",
+  "scripts": { "test": "node --test", "serve": "python3 -m http.server 8080 --bind 127.0.0.1", "render": "node src/cli.mjs" },
+  "license": "MIT"
+}

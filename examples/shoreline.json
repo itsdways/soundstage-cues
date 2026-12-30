@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "name": "Quiet shoreline",
+  "duration": 8,
+  "sampleRate": 44100,
+  "masterGain": 0.72,
+  "listener": {
+    "from": {
+      "x": 0,
+      "z": 0
+    },
+    "to": {
+      "x": 3,
+      "z": 5
+    },
+    "headingDeg": 0
+  },
+  "layers": [
+    {
+      "type": "water",
+      "id": "shore-water",
+      "seed": 22,
+      "start": 0,
+      "end": 8,
+      "interval": 0,
+      "gain": 0.8,
+      "x": 5,
+      "z": 4,
+      "occlusion": 0,
+      "muted": false
+    },
+    {
+      "type": "wind",
+      "id": "shore-wind",
+      "seed": 91,
+      "start": 0,
+      "end": 8,
+      "interval": 0,
+      "gain": 0.5,
+      "x": -5,
+      "z": 2,
+      "occlusion": 0,
+      "muted": false
+    },
+    {
+      "type": "footstep",
+      "id": "gravel-walk",
+      "seed": 85,
+      "start": 1,
+      "end": 6.2,
+      "interval": 0.6,
+      "gain": 0.42,
+      "x": 1,
+      "z": 1,
+      "occlusion": 0,
+      "muted": false
+    },
+    {
+      "type": "creak",
+      "id": "dock-creak",
+      "seed": 17,
+      "start": 6.3,
+      "end": 7.8,
+      "interval": 0,
+      "gain": 0.7,
+      "x": 3,
+      "z": 6,
+      "occlusion": 0,
+      "muted": false
+    }
+  ]
+}
